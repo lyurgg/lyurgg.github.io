@@ -17,13 +17,13 @@ nft_id,character_name,server,gp,character_class,starting_price
 19,VANDAM,Severance,"256,026",Archer,
 20,Muspel,NAEU005,"251,281",Warlord,
 21,Chow周,Kings,,Rune Fighter,
-22,SungJ1nn,Chess,"437,875",Archer,
+22,SungJ1nn,Chess,"422,707",Archer,
 23,XEZ,sapPHire,"213,336",Rune Fighter,
 24,Prome7,Sombra,,Archer,
 25,xPRIMAVERAx,Kings,"328,265",Archer,
 26,ÐemonCrowley,Sombra,"382,262",Archer,
 27,南拳媽媽,HERO,"229,112",Rune Fighter,
-28,덤Ѕkon,PH Empire,"431,188",Assassin,
+28,덤Ѕkon,PH Empire,"431,243",Assassin,
 29,Mem0,Kings,"309,831",Archer,500
 30,やばい,Kings,,Volva,
 31,パンダ,SAKURA,,Archer,
@@ -42,7 +42,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 44,aggoria36,Sombragg,,Skald,
 45,xAis3n,TVJ,,Rune Fighter,
 46,FLOKURAS棉絨,Sombragg,"258,490",Skald,
-47,HEX,NAEU005,"355,175",Archer,
+47,HEX,NAEU005,"355,895",Archer,
 48,Kalista,Sombragg,"220,330",Skald,
 49,SNX҃҃҃,TheOrigin,"244,240",Archer,
 50,Darkvip00,OLIMPO,"221,977",Archer,
@@ -77,7 +77,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 79,Apulanta,Sombragg,"267,816",Archer,
 80,一意Athena,Kings,,Rune Fighter,
 81,義Grid,ASIA015,"284,425",Archer,
-82,Neftida,TheOrigin,"431,595",Assassin,
+82,Neftida,TheOrigin,"432,098",Assassin,
 83,MaliQue,NAEU007,"262,263",Archer,
 84,Шишуля,Moscow,,Rune Fighter,
 85,KrueII,Severance,"447,522",Archer,
@@ -346,7 +346,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 348,MrDesire,Moscow,"195,629",Rune Fighter,
 349,BTxxSadly,sapPHire,"296,420",Rune Fighter,
 350,ButchBelgica,Chess,"312,736",Archer,
-351,itZmeLandz,Chess,"504,126",Assassin,
+351,itZmeLandz,Chess,"504,289",Assassin,
 352,Vexx,UniRevivaL,,Archer,
 353,Dok70,EBD,"269,026",Archer,
 354,Pøoliv,NAEU006,"212,459",Archer,350
@@ -402,7 +402,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 404,Void,PROSGARD,,Archer,
 405,Gza,NAEU005,,Rune Fighter,
 406,Aides,ASIA020,,Volva,
-407,Xlll,TheOrigin,"226,473",Archer,
+407,Xlll,TheOrigin,"226,473",Archer,119
 408,RogerKonige,Sombragg,"213,144",Warlord,80
 409,抽一口大麻,Kings,,Archer,
 410,Fated,SA007,"205,037",Archer,
@@ -426,10 +426,10 @@ nft_id,character_name,server,gp,character_class,starting_price
 428,plaboo,ASIA044,"264,699",Volva,
 429,Andieé,Kings,"390,076",Assassin,
 430,Còrtàdo,TheOrigin,"383,864",Rune Fighter,
-431,・Zach・,TheOrigin,"400,821",Archer,
+431,・Tyc・,NAEU005,"449,541",Assassin,"7,500"
 432,Smòke,Kings,"340,408",Archer,
 433,ulak,NAEU005,,Archer,
-434,Valkyrie戦乙女,Kings,"410,864",Assassin,"9,000"
+434,Valkyrie戦乙女,Kings,"410,864",Assassin,"7,000"
 435,SAPER,NAEU006,"246,471",Archer,
 436,Solrac,Moscow,"179,821",Volva,
 437,Zakias,WAYFINDERS,,Skald,
@@ -447,7 +447,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 449,Addalion,Moscow,"168,245",Skald,
 450,Hohenheim,HERO,"239,331",Skald,
 451,有茸奶大,Kings,"391,431",Skald,
-452,TWnOx,PH Empire,"485,600",Assassin,
+452,TWnOx,PH Empire,"485,630",Assassin,
 453,Schum4,BRAVOS,,Archer,
 454,Momoメ,,,Rune Fighter,
 455,Francis,São Paulo,,Volva,
@@ -500,7 +500,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 502,OCronos,Sombragg,"241,184",Archer,
 503,Pastel,NAEU004,"252,423",Archer,
 504,Aslaüg,SA005,"238,165",Archer,
-505,MachiPH,Kings,"325,114",Skald,
+505,MachiPH,Chess,"340,667",Assassin,650
 506,ISoAI,NAEU005,"168,928",Archer,
 507,Bothild,NAEU006,"238,560",Rune Fighter,
 508,Vstory,NAEU015,"212,861",Archer,
@@ -581,7 +581,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 583,Ghøstメ,São Paulo,"334,307",Archer,
 584,Arkrinha,Sombra,"243,694",Archer,
 585,Vivile,HERO,"206,203",Archer,
-586,TETINHO乡,OLIMPO,"391,580",Rune Fighter,
+586,TETINHO乡,OLIMPO,"393,593",Rune Fighter,"1,800"
 587,Zee,Kings,,Archer,
 588,EzNoW,bugs,"189,781",Rune Fighter,
 589,Yuraツ,Severance,"522,725",Skald,
@@ -710,7 +710,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 712,สนามรอง,UniRevivaL,"234,288",Skald,
 713,英俊的Kuyss,Chess,"210,462",Archer,
 714,TOMSSS69,Kings,,Skald,
-715,Zokichida,Chess,"362,242",Rune Fighter,
+715,Zokichida,Chess,"362,685",Rune Fighter,
 716,PorpoLEpriLッ,Kings,"286,431",Archer,
 717,唐影,Tokyo,"330,127",Archer,
 718,Vanexel75,IceXgame,"180,753",Archer,
@@ -718,7 +718,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 720,Zeroox,SA005,"325,172",Rune Fighter,
 721,Spicyyyyメ,HERO,"229,042",Rune Fighter,
 722,マークKoko,Chess,"274,556",Archer,
-723,Fishmandota,NAEU005,"278,624",Archer,
+723,Fishmandota,TheOrigin,"278,520",Archer,190
 724,Lavidoms,NAEU005,"235,594",Archer,
 725,HOFPinBong,HERO,"222,195",Archer,
 726,ManguRTN,,"203,248",Volva,
@@ -747,7 +747,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 749,KhanhKhi,ASIA054,,Archer,
 750,ไทยพาณิชย์,HERO,"250,748",Archer,
 751,Suiikaa,ASIA019,"233,136",Archer,
-752,Onichan,ASIA016,"377,162",Skald,"1,200"
+752,Onichan,ASIA016,"360,434",Skald,
 753,Yuni0my,NAEU005,"315,837",Assassin,
 754,Bumkin,HERO,"278,040",Rune Fighter,
 755,JaoCynx,UniRevivaL,,Volva,
@@ -759,7 +759,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 761,Jilli44,UniRevivaL,"194,670",Archer,
 762,PUDGE,NAEU007,"177,146",Archer,
 763,W00NWAii,UniRevivaL,,Archer,
-764,DiaViekone,ASIA025,"473,803",Assassin,
+764,DiaViekone,ASIA025,"475,148",Assassin,
 765,Sp1teful,NAEU005,"295,657",Archer,
 766,CuraQueNada,Sombra,"219,988",Skald,
 767,UwUBamUwU,HERO,"303,244",Archer,
@@ -801,7 +801,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 803,Mohini,ASIA021,"207,400",Archer,
 804,SuperShyy,HERO,"322,485",Archer,
 805,Oracliel,Manila,"197,513",Skald,
-806,Shochu,Dbrothers,"384,797",Assassin,
+806,Shochu,Dbrothers,"384,969",Assassin,
 807,baz,IceXgame,"204,282",Berserker,
 808,10泡尿360度烫死你,Kings,"359,841",Archer,
 809,Ak4za,Kings,"195,331",Rune Fighter,
@@ -963,7 +963,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 965,TbirT,ASIA054,"225,537",Skald,"2,995"
 966,slade0314,HOF1,"229,304",Archer,
 967,GOSPlay,Severance,"188,603",Skald,
-968,JFreitaaS,Severance,"373,934",Skald,
+968,JFreitaaS,SA007,"357,436",Skald,
 969,7JANTA,Sombra,"264,040",Archer,
 970,Xendyzion,SA005,"330,852",Archer,
 971,MgL95,NAEU006,"178,746",Volva,
@@ -1202,7 +1202,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 1204,MeduzaHellzツ,Sombra,"248,921",Archer,
 1205,運命Grae,Kings,,Archer,
 1206,鬼Mashu,HERO,"323,049",Archer,
-1207,3Palästina,NAEU005,"622,077",Assassin,
+1207,3Palästina,NAEU005,"622,368",Assassin,
 1208,WolFly,NAEU015,,Rune Fighter,
 1209,Munggo,sapPHire,"151,247",Archer,550
 1210,Dendena,Sombragg,"233,052",Archer,
@@ -1243,15 +1243,15 @@ nft_id,character_name,server,gp,character_class,starting_price
 1245,KalListo,UniRevivaL,"271,032",Archer,
 1246,SirGabreu,Sombra,,Rune Fighter,
 1247,Chaplin,NAEU005,"254,121",Skald,
-1248,PizzaHeal,Severance,"411,552",Skald,
+1248,PizzaHeal,Severance,"428,602",Skald,
 1249,・meLLa・,TheOrigin,"490,510",Archer,
 1250,pexdro,Sombragg,"169,648",Archer,
 1251,MrPickless,Sombragg,"272,434",Warlord,
-1252,Zambrao,Sombragg,"371,686",Skald,
+1252,Zambrao,Sombragg,"372,107",Skald,
 1253,ARTSSECOND,SA005,"203,401",Rune Fighter,199
 1254,OCPDiedra,NAEU004,"164,568",Volva,250
 1255,Bugy,NAEU004,"200,600",Archer,
-1256,Lisboa029,Sombragg,"170,959",Archer,
+1256,Lisboa029,SA007,"200,396",Archer,
 1257,ZLOI,Moscow,"310,321",Archer,
 1258,メRed,Sombra,"218,740",Archer,
 1259,XBlackCatX,UniRevivaL,"171,284",Rune Fighter,
@@ -1289,7 +1289,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 1291,February,TVJ,"220,144",Skald,
 1292,dexie,IceXgame,"157,359",Archer,
 1293,Yanler,HOF5,"320,327",Assassin,
-1294,Xi,São Paulo,"186,118",Archer,
+1294,Xi,SA007,"192,574",Archer,
 1295,BornToKiLL,Sombragg,,Archer,
 1296,YaMaC1,NAEU015,"176,521",Archer,
 1297,мак,Moscow,"144,806",Skald,600
@@ -1376,7 +1376,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 1378,lanS・,NAEU004,"227,151",Archer,
 1379,メShinok,Sombra,"203,567",Archer,170
 1380,名人堂丶Pola,HERO,,Skald,
-1381,PES4DELO,Sombra,"248,135",Rune Fighter,
+1381,PES4DELO,SA007,"246,396",Rune Fighter,
 1382,TruthSeeker,PROSGARD,"210,440",Berserker,
 1383,Gandalff,TVJ,"316,573",Archer,
 1384,ArtemisArch,BRAVOS,"202,625",Archer,
@@ -1418,7 +1418,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 1420,DARKx,TheOrigin,"212,083",Skald,
 1421,TiadoBeck,MarcoVeio,,Skald,
 1422,JulioPaisツ,MarcoVeio,,Rune Fighter,
-1423,oki,Severance,"250,368",Archer,
+1423,oki,SA007,"249,003",Archer,
 1424,Luckyn,Severance,"313,021",Archer,
 1425,SSWAT,Kings,,Archer,
 1426,bunchaa,Sombra,"302,324",Archer,
@@ -1436,7 +1436,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 1438,Burajirujin,SA006,"167,753",Volva,
 1439,xLucyPearl,HERO,"212,717",Archer,
 1440,HOFHealerAce,HOF2,"248,919",Skald,600
-1441,The1One,Kings,"473,936",Rune Fighter,
+1441,The1One,Kings,"494,433",Rune Fighter,
 1442,Paucin,ISEKAI,,Volva,
 1443,血手女王,ASIA047,,Archer,
 1444,BullFiendBot,ASIA044,,Rune Fighter,
@@ -1510,7 +1510,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 1512,Yaomiu,NAEU005,"158,597",Volva,
 1513,xPancake,Chess,"222,893",Rune Fighter,
 1514,奎爾塞拉,HERO,,Archer,
-1515,Keeelmayอึ,PROSGARD,"354,115",Archer,
+1515,Keeelmayอึ,Chess,"376,198",Archer,
 1516,Greml,ASIA054,,Skald,
 1517,Camuflad0,Sombra,"322,732",Archer,
 1518,DarknessMage,Sombra,"160,441",Volva,
@@ -1532,7 +1532,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 1534,chengnan,ASIA022,"188,157",Volva,
 1535,SaiBlaze,ASIA054,"235,892",Archer,
 1536,HOFAntchong,Kings,,Volva,
-1537,・MiuMiu・,ASIA022,"470,713",Assassin,
+1537,・MiuMiu・,ASIA022,"471,788",Assassin,
 1538,EøH01,Sombragg,"231,371",Archer,
 1539,SleepyDen,NAEU005,"208,768",Rune Fighter,500
 1540,泰蘭妲o語風,HERO,"210,160",Skald,
@@ -1709,7 +1709,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 1711,HAGGARD,NAEU005,"236,703",Berserker,
 1712,xXx,TheOrigin,"191,482",Volva,
 1713,江南Blidss,SA007,"241,399",Archer,
-1714,Rozieメ,NAEU005,"520,364",Assassin,
+1714,Rozieメ,NAEU005,"520,148",Assassin,
 1715,FT77JL,UniRevivaL,"179,334",Archer,
 1716,LovelyBones,TheOrigin,"249,180",Rune Fighter,
 1717,VsI,Moscow,,Archer,
@@ -1753,11 +1753,11 @@ nft_id,character_name,server,gp,character_class,starting_price
 1755,리페,Sombra,"262,454",Berserker,
 1756,メProteusメ,TheOrigin,"440,631",Archer,
 1757,DelaZ,NAEU004,"209,624",Rune Fighter,
-1758,DarkCrossツ,SA005,"372,591",Rune Fighter,
+1758,DarkCrossツ,Sombragg,"383,448",Rune Fighter,"1,099"
 1759,ジBäLdoG,Bayabas,"241,568",Rune Fighter,
 1760,Naff,Sombragg,"221,954",Skald,
 1761,KUYKUY,Chess,,Archer,
-1762,XandaoB0T,Severance,"407,453",Volva,
+1762,XandaoB0T,Severance,"407,939",Volva,
 1763,BlackBurn,Sombra,"289,188",Archer,
 1764,CuraLança,MarcoVeio,"194,104",Rune Fighter,
 1765,NoKa,Kings,"204,131",Berserker,
@@ -1941,7 +1941,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 1943,YTーProteino,Sombra,"240,017",Archer,
 1944,kildarks,MarcoVeio,"148,721",Volva,
 1945,Acandamo,NAEU006,"164,843",Archer,
-1946,90Watts,HERO,"290,146",Archer,350
+1946,90Watts,HERO,"290,146",Archer,290
 1947,Adenoma,TheOrigin,"275,752",Skald,
 1948,Distraüght,TVJ,"309,077",Archer,
 1949,SailorTwift,TVJ,,Archer,
@@ -1952,7 +1952,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 1954,浪子KingAiz,Bayabas,"299,927",Archer,
 1955,Salvaje・Zac,Sombragg,"432,841",Assassin,
 1956,doken1,NAEU015,"266,851",Archer,
-1957,Lambo,Sombragg,"221,857",Archer,
+1957,Lambo,SA007,"226,855",Archer,
 1958,MULHEDOMEDIT,Sombra,,Archer,
 1959,Abbathor,Sombra,"264,482",Skald,
 1960,Matthzz,Chess,,Warlord,
@@ -1988,7 +1988,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 1990,Scirea,ISEKAI,"221,348",Skald,
 1991,ToPlayUS,SA007,"185,996",Volva,
 1992,SlimXl,NAEU005,,Skald,
-1993,ShaD0WGiF,ASIA044,"274,652",Archer,
+1993,ShaD0WGiF,Kings,"380,580",Archer,"3,500"
 1994,croost,sapPHire,"221,856",Volva,
 1995,Rydacc,NAEU006,"309,136",Archer,800
 1996,supisupi,NAEU007,"209,210",Archer,
@@ -2070,7 +2070,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 2072,Semperツ,Kings,,Archer,
 2073,RodranX,NAEU006,"181,601",Archer,
 2074,Notorious・,NAEU005,"297,606",Rune Fighter,"1,850"
-2075,先輩Dadaaa,PH Empire,"470,130",Rune Fighter,
+2075,先輩Dadaaa,PH Empire,"482,848",Rune Fighter,
 2076,60Hz,Kings,,Archer,
 2077,alloie,Chess,"188,873",Volva,
 2078,V4YNE,Kings,"245,083",Archer,
@@ -2276,7 +2276,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 2278,Sjöfn,NAEU003,"175,892",Skald,
 2279,Toxifulメ,NAEU005,"366,773",Skald,
 2280,BKメSILI,NAEU009,"317,039",Rune Fighter,
-2281,Lowcura,Severance,"271,738",Skald,
+2281,Lowcura,SA007,"265,978",Skald,
 2282,Doomstin,Sombra,"168,360",Skald,
 2283,JAYLERRR,UniRevivaL,,Archer,
 2284,Hsui,PROSGARD,,Rune Fighter,
@@ -2325,7 +2325,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 2327,Dougueira,OLIMPO,"301,572",Archer,380
 2328,Rafnabad,ASIA020,"201,541",Archer,
 2329,MrsBushidOo,IceXgame,"219,215",Rune Fighter,
-2330,Sannagi,TheOrigin,"219,268",Skald,
+2330,Sannagi,TheOrigin,"238,699",Skald,99
 2331,CH彡Ayem,TVJ,,Skald,
 2332,Tahmayris,NAEU005,"360,092",Archer,
 2333,LaP4TrOnAaA,NAEU004,"227,453",Skald,
@@ -2356,12 +2356,12 @@ nft_id,character_name,server,gp,character_class,starting_price
 2358,Enerie,ASIA025,"155,807",Skald,
 2359,Caøs,Severance,"210,316",Rune Fighter,
 2360,Rahruk,NAEU005,"206,345",Warlord,
-2361,老式溜肉段,ASIA048,"361,918",Archer,
+2361,老式溜肉段,ASIA048,"362,005",Archer,
 2362,笑弟oo,ASIA045,,Archer,
 2363,xPH,Severance,"213,687",Volva,
 2364,MirXP,SA007,"228,135",Archer,
 2365,ChingU,Kings,"235,895",Archer,
-2366,kodao,Severance,"286,441",Archer,
+2366,kodao,Severance,"286,441",Archer,326
 2367,Стракс,TheOrigin,"140,892",Volva,
 2368,Parsifall,HOF1,"216,918",Skald,
 2369,WPWhite,NAEU006,"138,898",Volva,149
@@ -2446,7 +2446,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 2448,Chappiie,ASIA044,"200,636",Assassin,
 2449,Gazzik,NAEU004,"166,531",Archer,
 2450,0palite,TVJ,,Volva,
-2451,Piratik,TheOrigin,"360,633",Archer,
+2451,Piratik,TheOrigin,"361,026",Archer,
 2452,Xsantex,NAEU006,"173,583",Skald,
 2453,SongJiHyo,Chess,"149,460",Skald,
 2454,Natsuka,YGG,"318,674",Archer,
@@ -2547,7 +2547,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 2549,MALANDE,Bayabas,"160,680",Archer,
 2550,P1nkPOTOTOY,UniRevivaL,"260,375",Rune Fighter,
 2551,Fletcher,TVJ,"214,504",Archer,
-2552,Ciel,Sombragg,"325,095",Archer,
+2552,Ciel,SA007,"317,064",Archer,
 2553,TalkSickツ,sapPHire,"271,073",Archer,
 2554,BellaV,São Paulo,"158,357",Volva,250
 2555,cps,IceXgame,"184,874",Archer,
@@ -2741,7 +2741,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 2743,DotCom,Chess,"322,534",Archer,
 2744,LuсkyEleven,ASIA048,"287,058",Archer,
 2745,maguxa,São Paulo,"155,771",Volva,
-2746,Tafari,São Paulo,"172,743",Warlord,
+2746,Tafari,SA007,"177,533",Warlord,
 2747,BUDASS,ASIA075,"190,021",Archer,
 2748,AonFx,Kings,"198,294",Warlord,
 2749,JUZO96TH,sapPHire,"218,735",Rune Fighter,
@@ -2896,7 +2896,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 2898,Happinessツ,Chess,"532,068",Volva,
 2899,DEADLYHP,Kings,"295,935",Archer,
 2900,Aussi,NAEU005,"262,169",Archer,200
-2901,eXmakinå,Chess,"574,078",Assassin,
+2901,eXmakinå,Chess,"574,313",Assassin,
 2902,DistantX,ASIA020,"246,752",Rune Fighter,
 2903,AntonioO,Kings,"398,746",Archer,
 2904,Maffevys,ASIA016,"205,355",Archer,
@@ -2956,7 +2956,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 2958,Rufus,BRAVOS,"210,775",Rune Fighter,
 2959,Freem,EBD,"301,413",Volva,599
 2960,KpuTuH,NAEU004,"330,794",Rune Fighter,
-2961,ReAnimator,TheOrigin,"269,589",Archer,
+2961,ReAnimator,TheOrigin,"315,626",Archer,
 2962,名人堂Jสycêy・ツ,Severance,"307,028",Archer,
 2963,Opredador3,Sombra,"247,168",Archer,
 2964,Aileen,Moscow,"221,360",Archer,
@@ -2976,7 +2976,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 2978,Step性Mom,Kings,"237,072",Skald,
 2979,Ruiiz,Severance,"254,694",Archer,
 2980,keshii,Chess,"240,265",Skald,
-2981,ネPayLess,ISEKAI,"300,362",Archer,390
+2981,ネPayLess,ISEKAI,"300,362",Archer,380
 2982,Ashenfortune,Chess,"240,491",Rune Fighter,
 2983,Nhimxz,UniRevivaL,"293,319",Archer,
 2984,2Epic,YGG,"272,194",Archer,
@@ -2988,7 +2988,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 2990,Aux1,ASIA025,"210,769",Archer,
 2991,hеntаi,NAEU004,"428,211",Archer,
 2992,NoirMeister,Kings,"307,738",Archer,
-2993,legenda,TheOrigin,"193,677",Archer,120
+2993,legenda,TheOrigin,"193,677",Archer,100
 2994,么ppa゛,TheOrigin,"317,022",Archer,
 2995,1Stk,Sombra,"202,766",Archer,
 2996,karlisx,NAEU004,"246,831",Archer,
@@ -3174,7 +3174,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 3176,KoinKoin,TheOrigin,"237,611",Volva,
 3177,Mael,SA007,"212,559",Archer,
 3178,Saymon,NAEU004,"245,329",Rune Fighter,
-3179,ナエヴィイ,ASIA016,"391,583",Archer,
+3179,ナエヴィイ,ASIA016,"392,009",Archer,
 3180,RobsonM1TO,Severance,"243,094",Rune Fighter,
 3181,JIGASAW,Severance,"239,960",Rune Fighter,
 3182,outlook,Severance,"171,572",Skald,
@@ -3202,7 +3202,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 3204,Mikoヅ,ASIA048,"200,311",Archer,
 3205,Азазелыч,NAEU004,"203,027",Archer,
 3206,TitoVanisen,ISEKAI,"201,085",Archer,
-3207,Yukina,Sombragg,"176,183",Volva,
+3207,Yukina,SA007,"182,027",Volva,
 3208,Yanerr,HERO,"209,012",Archer,
 3209,Forced,Sombragg,"226,426",Archer,
 3210,Summy,OLIMPO,"396,224",Skald,
@@ -3303,7 +3303,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 3305,wes゗゚゙゚,Sombra,"287,523",Archer,
 3306,TheGhost,TheOrigin,"276,139",Archer,
 3307,PingGuerrero,HERO,"308,561",Assassin,
-3308,xPepa,Chess,"301,234",Archer,
+3308,Soren의사,Chess,"423,939",Skald,
 3309,HevAbai,Chess,"259,184",Archer,
 3310,Kissmamba,Kings,"203,193",Archer,
 3311,OroroMonroe,ISEKAI,"248,218",Volva,
@@ -3431,7 +3431,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 3433,nft0021,SAKURA,"386,581",Warlord,
 3434,lighting,YGG,"255,546",Rune Fighter,
 3435,Padcvinki,NAEU004,"335,728",Rune Fighter,
-3436,Dogshow,NOVA,"269,329",Archer,250
+3436,Dogshow,NOVA,"269,329",Archer,225
 3437,Baldur,PROSGARD,"180,042",Berserker,
 3438,Ziraeael0,sapPHire,"208,377",Archer,
 3439,anhdatvip,HERO,"172,655",Archer,
@@ -3479,7 +3479,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 3481,Jszn,Bayabas,"259,545",Archer,
 3482,บรพารับบ่ได้,ASIA044,"228,020",Berserker,300
 3483,甜在忧伤,UniRevivaL,"217,204",Archer,
-3484,公孫情,ASIA036,"353,249",Skald,
+3484,公孫情,ASIA036,"353,444",Skald,
 3485,ユーバー,Kings,"401,839",Assassin,
 3486,JakStripador,OLIMPO,"422,840",Assassin,
 3487,ตอร์ปิโด,HOF2,"216,721",Volva,
@@ -3533,7 +3533,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 3535,OdipPogi,ASIA054,"208,777",Archer,
 3536,Attas,NAEU004,"200,799",Archer,
 3537,Нарана,NAEU004,"136,880",Archer,
-3538,Biriguzi,São Paulo,"174,678",Skald,
+3538,Biriguzi,SA007,"178,467",Skald,
 3539,Ino,Chess,"245,981",Rune Fighter,
 3540,suzuka,São Paulo,"219,307",Rune Fighter,
 3541,Mirsado,Kings,"330,209",Volva,
@@ -3582,7 +3582,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 3584,20Kapel,NAEU004,"181,049",Archer,
 3585,Rega,NAEU006,"248,352",Archer,
 3586,BRD,STEAM003,"221,969",Rune Fighter,
-3587,Gusto,Sombra,"177,858",Skald,
+3587,Gusto,SA007,"184,879",Skald,
 3588,BahamutWar,São Paulo,"164,913",Archer,
 3589,Bananinツ,NAEU006,"140,254",Skald,200
 3590,Jorfredd27,TheOrigin,"152,455",Skald,
@@ -3649,7 +3649,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 3651,HOFBONGIN6,HOF2,"161,473",Skald,
 3652,Doanhwa,Kings,"192,751",Warlord,
 3653,КакТак,Moscow,"362,869",Archer,
-3654,Betobooster,NAEU005,"495,286",Archer,
+3654,Betobooster,NAEU005,"495,301",Archer,
 3655,xBer2,ASIA054,"406,453",Rune Fighter,
 3656,Köpi,Kings,"316,839",Rune Fighter,
 3657,lScorpionl,Chess,"285,364",Archer,
@@ -3657,7 +3657,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 3659,Dexxu,STEAM001,"249,554",Assassin,550
 3660,Vaelith,NAEU005,"342,507",Volva,
 3661,Eyrine,ASIA044,"293,838",Rune Fighter,
-3662,xyzx,Chess,"369,417",Skald,
+3662,xyzx,Chess,"373,545",Skald,
 3663,Jubazzz,Sombragg,"193,764",Skald,
 3664,eLt1tY,NAEU004,"225,448",Archer,
 3665,Blackcookie,OLIMPO,"303,237",Rune Fighter,
@@ -3673,7 +3673,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 3675,Kipiler,NAEU005,"208,645",Archer,
 3676,Thordz,ISEKAI,"364,736",Berserker,
 3677,kryuuu1,Tokyo,"375,379",Rune Fighter,
-3678,Madapaká,TTB,"407,708",Archer,
+3678,Madapaká,TTB,"398,920",Archer,
 3679,アaz,São Paulo,"218,183",Archer,
 3680,Ryuzoo,NAEU005,"259,569",Archer,
 3681,Godzii,Chess,"345,209",Archer,
@@ -3691,7 +3691,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 3693,1500,sapPHire,"299,064",Archer,
 3694,TSenSeiT,Bangkok,"175,241",Volva,
 3695,Vickie,Sombra,"222,463",Rune Fighter,
-3696,Demux,TheOrigin,"438,728",Archer,
+3696,Demux,TheOrigin,"439,088",Archer,
 3697,buchishucai,ASIA048,"297,419",Archer,
 3698,Афинка,EBD,"207,744",Archer,
 3699,战士Kayoyo671,ASIA044,"374,097",Rune Fighter,
@@ -3713,7 +3713,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 3715,SleepyFul,NAEU005,"370,503",Archer,
 3716,Mauieee,Kings,"273,689",Skald,
 3717,苏察哈尔灿,ASIA048,"275,886",Archer,
-3718,王子F2PGod,PH Empire,"486,642",Assassin,
+3718,王子F2PGod,PH Empire,"486,672",Assassin,
 3719,amelie,NAEU005,"316,448",Archer,
 3720,TerraVermelh,SA007,"207,115",Skald,
 3721,NÓVA,sapPHire,"309,127",Rune Fighter,
@@ -3726,7 +3726,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 3728,HeLLGLiDeR,NAEU005,"212,145",Volva,650
 3729,Melena,IceXgame,"352,948",Rune Fighter,"1,100"
 3730,zean,TheOrigin,"282,726",Archer,
-3731,Wrioo,ASIA016,"469,673",Volva,"10,000"
+3731,Wrioo,ASIA016,"469,673",Volva,
 3732,NamNami,ASIA044,"220,809",Skald,
 3733,NamiNam,ASIA044,"311,686",Archer,
 3734,MAKELOVE教授,ASIA015,"502,910",Archer,
@@ -3860,7 +3860,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 3862,Yishang゜,Kings,"356,080",Archer,"1,100"
 3863,Kurap0,sapPHire,"285,069",Berserker,
 3864,Blackery,EBD,"214,522",Rune Fighter,
-3865,妖Hades,Kings,"409,001",Assassin,
+3865,妖Hades,Kings,"410,636",Assassin,
 3866,GESGEEE,SAKURA,"211,557",Archer,210
 3867,SinPiTan,TVJ,"242,467",Berserker,
 3868,ConTRAcTOR,TheOrigin,"305,542",Volva,580
@@ -3897,8 +3897,8 @@ nft_id,character_name,server,gp,character_class,starting_price
 3899,Aegonnn,Chess,"289,340",Skald,
 3900,pandesahl,Kings,"319,670",Skald,
 3901,oOPabzOo,ASIA022,"252,929",Skald,
-3902,Këis,NOVA,"356,842",Archer,
-3903,JiN・Mori,OLIMPO,"396,041",Assassin,
+3902,Këis,NOVA,"348,921",Archer,
+3903,JiN・Mori,OLIMPO,"396,045",Assassin,
 3904,PinkStar,Moscow,"314,632",Volva,
 3905,noisycat,ISEKAI,"188,154",Archer,
 3906,Yzimi,sapPHire,"248,405",Skald,
@@ -3917,10 +3917,10 @@ nft_id,character_name,server,gp,character_class,starting_price
 3919,CARDILLAC,Kings,"293,268",Rune Fighter,
 3920,Trizon,ASIA020,"168,964",Volva,
 3921,Avangard,Sombra,"206,446",Archer,
-3922,KL4US,PH Empire,"357,187",Archer,
+3922,KL4US,PH Empire,"364,791",Archer,
 3923,Suchada,ASIA044,"226,081",Skald,
 3924,kooooooon,Kings,"325,110",Archer,
-3925,MissMag,SA005,"259,403",Skald,
+3925,MissMag,SA007,"258,609",Skald,
 3926,Xenarc,ASIA044,"230,502",Archer,
 3927,TOOMTAM,IceXgame,"307,355",Berserker,
 3928,Pirinc,STEAM005,"299,574",Rune Fighter,
@@ -3992,7 +3992,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 3994,Zebosi,NAEU005,"192,174",Archer,
 3995,Serge,EBD,"206,002",Archer,150
 3996,ИньЯнь,SAKURA,"321,703",Rune Fighter,"1,300"
-3997,Kamerunac,NAEU006,"233,528",Volva,148
+3997,Kamerunac,NAEU006,"233,528",Volva,
 3998,Apostle,sapPHire,"260,092",Archer,
 3999,Mazafaka,Moscow,"171,623",Skald,700
 4000,hahaha222,Chess,"260,485",Archer,
@@ -4050,7 +4050,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 4052,Ryla,TheOrigin,"346,482",Skald,
 4053,TheKingCris,NAEU006,"204,926",Skald,
 4054,ЗЛ0Й,Moscow,"553,138",Rune Fighter,
-4055,BogeCN,ASIA009,"361,530",Skald,
+4055,BogeCN,ASIA009,"347,302",Skald,"1,380"
 4056,jaceDyGaming,Kings,"323,976",Rune Fighter,
 4057,N0va,HERO,"282,655",Archer,"1,000"
 4058,Gowtherr,YGG,"336,814",Archer,
@@ -4179,7 +4179,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 4181,风萧萧,ASIA014,"340,064",Archer,"1,200"
 4182,GG私はただの農家です,HERO,"325,755",Archer,
 4183,Airi,TheOrigin,"234,958",Skald,
-4184,Watts,NAEU004,"391,130",Rune Fighter,"3,999"
+4184,Watts,NAEU004,"391,130",Rune Fighter,"3,450"
 4185,xaka,ISEKAI,"252,270",Archer,
 4186,一RECA一,HOF1,"352,483",Volva,
 4187,YAP,ISEKAI,"280,209",Archer,
@@ -4197,7 +4197,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 4199,Lowki,TVJ,"271,608",Skald,
 4200,sakura侍,SAKURA,"368,207",Warlord,
 4201,幸运紫川ヾ,HERO,"268,527",Archer,
-4202,Pukarat,Dbrothers,"502,636",Assassin,
+4202,Pukarat,Dbrothers,"503,053",Assassin,
 4203,NooBasteR,EBD,"249,360",Archer,
 4204,MissFortune,Bayabas,"300,019",Archer,
 4205,Mathinilda,TVJ,"244,431",Skald,369
@@ -4229,7 +4229,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 4231,R3aper,HERO,"274,508",Skald,
 4232,Rapthorneメ,SAKURA,"344,161",Rune Fighter,
 4233,GladoWar,IceXgame,"250,792",Assassin,
-4234,xS2x,ASIA025,"276,542",Archer,
+4234,xS2x,ASIA025,"276,669",Archer,
 4235,OjiTwo,SAKURA,"473,903",Archer,
 4236,长天一色,ASIA015,"377,002",Archer,
 4237,k0mugi69,HOF1,"232,573",Berserker,199
@@ -4260,13 +4260,13 @@ nft_id,character_name,server,gp,character_class,starting_price
 4262,Minnerø,NOVA,"348,357",Archer,
 4263,UnaMaguita,TheOrigin,"287,025",Volva,350
 4264,LazyメPandaツ,Kings,"392,236",Rune Fighter,
-4265,NosferiusXII,NAEU005,"298,742",Rune Fighter,20
+4265,NosferiusXII,NAEU005,"298,742",Rune Fighter,185
 4266,mikaza,YakuGames,"276,654",Archer,
 4267,HunterSung,HERO,"339,095",Assassin,
-4268,OPingu,Severance,"289,117",Archer,
+4268,OPingu,Severance,"289,382",Archer,
 4269,JimmySteven,Severance,"325,776",Archer,
 4270,Balisongメ,NAEU005,"429,560",Assassin,
-4271,Avto,Bangkok,"295,411",Assassin,400
+4271,Avto,Bangkok,"295,411",Assassin,300
 4272,SirZver,ASIA054,"280,959",Assassin,
 4273,rexuszs,ASIA016,"238,983",Rune Fighter,350
 4274,HypNoX,NAEU005,"356,182",Rune Fighter,
@@ -4274,20 +4274,20 @@ nft_id,character_name,server,gp,character_class,starting_price
 4276,XตัวละครลับX,PROSGARD,"242,601",Archer,
 4277,依廉,Bangkok,"478,932",Rune Fighter,
 4278,ZaviaTH,Kings,"402,817",Archer,
-4279,1Luckÿÿ,Chess,"344,028",Skald,"1,200"
+4279,1Luckÿÿ,Chess,"344,028",Skald,750
 4280,Aciid,YGG,"262,620",Archer,
 4281,Wyvrn,TTB,"319,570",Skald,
 4282,Pilgrim,ASIA016,"248,797",Archer,
 4283,閃擊のEEGx不幸,HERO,"302,457",Berserker,850
 4284,Sho守,ISEKAI,"306,110",Archer,600
-4285,sasa,TheOrigin,"307,745",Archer,
+4285,sasa,TheOrigin,"308,022",Archer,
 4286,JohnnyGuitar,NAEU005,"240,175",Archer,
 4287,wrdgpt,NAEU005,"213,750",Volva,"1,390"
 4288,JOSEMURAツ,HERO,"318,058",Archer,
 4289,Yajos,TheOrigin,"268,782",Skald,500
 4290,ArLoot,ASIA009,"244,593",Archer,
 4291,bubaleh,NAEU004,"367,718",Assassin,849
-4292,Lökí,sapPHire,"328,723",Rune Fighter,
+4292,Lökí,sapPHire,"313,180",Rune Fighter,
 4293,芝士白熊,ASIA014,"297,098",Rune Fighter,
 4294,Vaynce,Kings,"360,002",Rune Fighter,
 4295,МЕЧЕННЫЙ,NAEU004,"265,426",Assassin,
@@ -4303,7 +4303,7 @@ nft_id,character_name,server,gp,character_class,starting_price
 4305,一生要强,ASIA015,"301,987",Archer,
 4306,MRose,ASIA022,"381,687",Archer,
 4307,SujiruKimame,SA005,"241,584",Volva,500
-4308,王雞油,PH Empire,"444,910",Rune Fighter,
+4308,王雞油,PH Empire,"448,775",Rune Fighter,
 4309,Fame,NAEU004,"329,166",Rune Fighter,
 4310,kingkupal,ISEKAI,"297,871",Archer,480
 4311,SyndeL,TVJ,"300,832",Assassin,
@@ -4319,8 +4319,8 @@ nft_id,character_name,server,gp,character_class,starting_price
 4321,Piibii,Chess,"375,646",Assassin,
 4322,xOnnep,NAEU005,"237,737",Archer,
 4323,艾琳Juno,Chess,"389,318",Volva,
-4324,メZoEyメ,ASIA016,"333,886",Rune Fighter,
-4325,Aftershock,Chess,"309,627",Archer,600
+4324,メZoEyメ,ASIA016,"333,903",Rune Fighter,
+4325,Aftershock,Chess,"309,627",Archer,500
 4326,PY322,sapPHire,"371,828",Volva,
 4327,游侠,TTB,"356,926",Assassin,
 4328,JuicyWW,SAKURA,"283,513",Warlord,
@@ -4334,9 +4334,9 @@ nft_id,character_name,server,gp,character_class,starting_price
 4336,Florgen24,sapPHire,"262,244",Archer,
 4337,bakaljp,ASIA054,"296,832",Volva,
 4338,薩雷奇,ASIA036,"346,762",Archer,
-4339,JiCH,ISEKAI,"281,915",Skald,
+4339,JiCH,ISEKAI,"282,430",Skald,
 4340,ExPreDaToR,Chess,"347,819",Archer,
 4341,Anestetic,ASIA015,"331,565",Skald,
 4342,LucielleNami,Dbrothers,"443,339",Assassin,
 4343,BKメAfroBabe,NAEU005,"267,641",Skald,
-4344,Sh4nSTR,PH Empire,"323,168",Warlord,
+4344,Sh4nSTR,PH Empire,"323,612",Warlord,
