@@ -1,67 +1,67 @@
 {
   "_format": "ymir-split-json-v1",
   "kind": "mapping",
-  "record_count": 4344,
+  "record_count": 4346,
   "parts": [
     {
-      "file": "character_history.part-001-e780b0437ec8.json",
-      "bytes": 999022,
-      "sha256": "e780b0437ec8aec058864edf52405b3498081707fed823c01d1904e1eea6bdc1",
-      "records": 404
+      "file": "character_history.part-001-ae9b92a9a2c3.json",
+      "bytes": 993963,
+      "sha256": "ae9b92a9a2c33d2da896653274641980be458157c85dd398ea44a8fa71bf8412",
+      "records": 403
     },
     {
-      "file": "character_history.part-002-f8e0c1cb87ea.json",
-      "bytes": 999964,
-      "sha256": "f8e0c1cb87eab77027e9ff6182b063108fa9a33d115cedcd0a08091ccd886292",
-      "records": 411
+      "file": "character_history.part-002-de7be8877484.json",
+      "bytes": 999458,
+      "sha256": "de7be88774845661720da9d018dcd95b7e9edc7f5b20159455350a4b06196adc",
+      "records": 408
     },
     {
-      "file": "character_history.part-003-ee34924c3363.json",
-      "bytes": 999071,
-      "sha256": "ee34924c3363e6eebcda5afd9f01e600e574486b9d2cd1b78a8826c6164bf38e",
+      "file": "character_history.part-003-7e9646c3dc84.json",
+      "bytes": 997861,
+      "sha256": "7e9646c3dc8433d23ef75289a41c1927e3703ac9bff30996acf727f1a2ec5273",
       "records": 442
     },
     {
-      "file": "character_history.part-004-fcfdf4ec37d0.json",
-      "bytes": 997995,
-      "sha256": "fcfdf4ec37d0cd4fa3f3fd86f75f936b05fa522e6a7d042717f88e06dfa20e25",
+      "file": "character_history.part-004-058df6c82652.json",
+      "bytes": 999886,
+      "sha256": "058df6c8265259ba10679523ff5401ac4ce09f5e7870e6237e2cb53fd725cedf",
       "records": 450
     },
     {
-      "file": "character_history.part-005-291f25352b91.json",
-      "bytes": 999558,
-      "sha256": "291f25352b919c1b5b6a4fa60183444bf9264781b1c7528f6e66bccf86acd2f4",
-      "records": 475
+      "file": "character_history.part-005-d133dabbe5ca.json",
+      "bytes": 999927,
+      "sha256": "d133dabbe5ca473604a694afbd367a2f73cd6af0525f09580c33393aba913271",
+      "records": 473
     },
     {
-      "file": "character_history.part-006-62aa5ad48e53.json",
-      "bytes": 999575,
-      "sha256": "62aa5ad48e5347053789a84075d613c5f5f6995a4003758b241030cf2a733bec",
-      "records": 455
+      "file": "character_history.part-006-1418becb0b3a.json",
+      "bytes": 999640,
+      "sha256": "1418becb0b3a4a084dadad1d6b4db95d195b8428cc20262fdd7ce6dad93b2000",
+      "records": 456
     },
     {
-      "file": "character_history.part-007-68e252ab71a8.json",
-      "bytes": 997960,
-      "sha256": "68e252ab71a8f94ad39bf8aa8f2d01aa7653555646d94503ce0336b98c24d748",
-      "records": 482
+      "file": "character_history.part-007-72a718745b30.json",
+      "bytes": 999678,
+      "sha256": "72a718745b303cd9a8c7960cc8703dbdd8662f9d19d22588bf169a3dd6df22d6",
+      "records": 481
     },
     {
-      "file": "character_history.part-008-16f263e06880.json",
-      "bytes": 999591,
-      "sha256": "16f263e06880eebcc490a40ca0fefad7fe2f034d6328f3ad5bc53ec46d34c10c",
-      "records": 458
+      "file": "character_history.part-008-879aa701bcce.json",
+      "bytes": 998211,
+      "sha256": "879aa701bccea616d41782acb6af0f416d45d74ab6692b7e45f29a796c32098e",
+      "records": 457
     },
     {
-      "file": "character_history.part-009-8417ff5ab855.json",
-      "bytes": 997750,
-      "sha256": "8417ff5ab855f3b6044cba91765ecd466f677aaeffd80f7c6f42896726065cbb",
-      "records": 489
+      "file": "character_history.part-009-13c6574041b7.json",
+      "bytes": 997980,
+      "sha256": "13c6574041b7c59e68ed79490d66fd64464a20eefb5dd11b998e23310d57aa41",
+      "records": 488
     },
     {
-      "file": "character_history.part-010-9440d36617b3.json",
-      "bytes": 527033,
-      "sha256": "9440d36617b3b7ab9b902370e837ea4fed0e76048b84c52ae5b7cdc810a12d2d",
-      "records": 278
+      "file": "character_history.part-010-3c60eb4424d7.json",
+      "bytes": 550318,
+      "sha256": "3c60eb4424d7fc71c21b7c32ce1ff0d83b8cc74ca38b8861a7d718cb8788d0fe",
+      "records": 288
     }
   ]
 }
