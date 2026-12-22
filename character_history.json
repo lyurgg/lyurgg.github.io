@@ -1,67 +1,67 @@
 {
   "_format": "ymir-split-json-v1",
   "kind": "mapping",
-  "record_count": 4354,
+  "record_count": 4355,
   "parts": [
     {
-      "file": "character_history.part-001-0040a9be0d1a.json",
-      "bytes": 998718,
-      "sha256": "0040a9be0d1a57bc601d7651b95ef067704d0525639330b66e0ffeaf4b82a8e5",
-      "records": 401
+      "file": "character_history.part-001-bc5857ad0ac6.json",
+      "bytes": 996267,
+      "sha256": "bc5857ad0ac6349f8cd106bc16a73b4653565792467259305db0bee3bd8bd214",
+      "records": 400
     },
     {
-      "file": "character_history.part-002-9c9f46de84fb.json",
-      "bytes": 997828,
-      "sha256": "9c9f46de84fb1859fbbf19781d99ae6c3ac714b033d9544a7a55fc98537fa4f0",
-      "records": 406
+      "file": "character_history.part-002-efcb7687907b.json",
+      "bytes": 999007,
+      "sha256": "efcb7687907b023072f5ec53feb747302722226d63834335f759ae2a5513b997",
+      "records": 405
     },
     {
-      "file": "character_history.part-003-53648e3f9b42.json",
-      "bytes": 999960,
-      "sha256": "53648e3f9b42d839f007d5161df4c75c3bf12d7311d3bd1890b07bb733549838",
-      "records": 438
+      "file": "character_history.part-003-f7b950dd0014.json",
+      "bytes": 998210,
+      "sha256": "f7b950dd0014f74af216d608d321ec074b3305543ca897893543a0c584331f4a",
+      "records": 436
     },
     {
-      "file": "character_history.part-004-5168c6ba08de.json",
-      "bytes": 997750,
-      "sha256": "5168c6ba08def9abb23f715447610b5f5b8454d26685c8fa97b9c94c0c5a2c21",
-      "records": 444
+      "file": "character_history.part-004-b328082d8011.json",
+      "bytes": 999603,
+      "sha256": "b328082d8011f359cde875927f44a890042afa13ec9370bd30c4dd1ba3d38afe",
+      "records": 445
     },
     {
-      "file": "character_history.part-005-5a3c8a6b9d61.json",
-      "bytes": 998936,
-      "sha256": "5a3c8a6b9d6149bbf5c0441558e0c35a03b25482471961d8db02647230979aec",
-      "records": 468
+      "file": "character_history.part-005-48b7ab5a55e3.json",
+      "bytes": 998305,
+      "sha256": "48b7ab5a55e331dd8dff82074fe8de462062f7ba877a5a73d7ea8921cd6d8ed5",
+      "records": 464
     },
     {
-      "file": "character_history.part-006-9e55e7a11768.json",
-      "bytes": 998423,
-      "sha256": "9e55e7a11768a1d5f648eb7b387edfb100f6c82c82c5c3a97058191f66b23c28",
-      "records": 452
+      "file": "character_history.part-006-742ceec038d4.json",
+      "bytes": 998424,
+      "sha256": "742ceec038d45513374cc6575eceeca031a3c3e348aceb82cf07205d5a8eb21b",
+      "records": 451
     },
     {
-      "file": "character_history.part-007-ea0fc3a4260b.json",
-      "bytes": 997211,
-      "sha256": "ea0fc3a4260b50908368ad786717b53a72254a684368b0b69e7b2a6b7aa8d540",
+      "file": "character_history.part-007-6aa980792494.json",
+      "bytes": 999039,
+      "sha256": "6aa980792494b1f0b373a139f6a9f595bad9d4a06731d506be3a3363c35a5a2e",
       "records": 474
     },
     {
-      "file": "character_history.part-008-9c9120ff69dc.json",
-      "bytes": 999823,
-      "sha256": "9c9120ff69dc7087be0bb76bbcedda83f8477f696c7836dce79c9236bc303bf8",
-      "records": 457
+      "file": "character_history.part-008-1742f583872d.json",
+      "bytes": 998151,
+      "sha256": "1742f583872dca80ad5cc774c80fa75508dda2926da85b9efb123bf5ab6574e2",
+      "records": 456
     },
     {
-      "file": "character_history.part-009-90f958c2725e.json",
-      "bytes": 998081,
-      "sha256": "90f958c2725ed4c3cd1a89cb649e141d760d07d4c07e9ba06490c5d6f8e53f58",
-      "records": 477
+      "file": "character_history.part-009-63f883cfafb6.json",
+      "bytes": 998763,
+      "sha256": "63f883cfafb6166b145ea827e0cb05dbb21c33d24a7b2381a1a3dbe7db53a35f",
+      "records": 474
     },
     {
-      "file": "character_history.part-010-658c428e22fd.json",
-      "bytes": 661628,
-      "sha256": "658c428e22fdd38b204f5622f6bafbd472e6567cbdf7c5c5452eba6f7aeb781a",
-      "records": 337
+      "file": "character_history.part-010-6ff284a9bada.json",
+      "bytes": 695566,
+      "sha256": "6ff284a9bada8647240fe8dcf211cb552ff38f31e085afab4811638e17a9fb66",
+      "records": 350
     }
   ]
 }
