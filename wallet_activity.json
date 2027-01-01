@@ -39,22 +39,22 @@
     "schema_version": 1,
     "chain_id": 1111,
     "asset": "WEMIX",
-    "checked_at": "2026-12-31T21:49:11.386850+00:00",
+    "checked_at": "2027-01-01T22:04:54.855619+00:00",
     "source": "WEMIX Scan",
     "wallets": {
       "0xbeaabc38996609c58c1de8d30acd368ef47d5b63": {
-        "attempted_at": "2026-12-31T21:49:09.146280+00:00",
+        "attempted_at": "2027-01-01T22:04:52.300489+00:00",
         "regular": {
           "complete": true,
           "records_checked": 1000,
-          "checked_at": "2026-12-31T21:49:10.144807+00:00",
-          "attempted_at": "2026-12-31T21:49:09.147570+00:00"
+          "checked_at": "2027-01-01T22:04:53.561285+00:00",
+          "attempted_at": "2027-01-01T22:04:52.301653+00:00"
         },
         "internal": {
           "complete": true,
           "records_checked": 1000,
-          "checked_at": "2026-12-31T21:49:11.330825+00:00",
-          "attempted_at": "2026-12-31T21:49:10.145598+00:00"
+          "checked_at": "2027-01-01T22:04:54.807466+00:00",
+          "attempted_at": "2027-01-01T22:04:53.562197+00:00"
         }
       }
     },
